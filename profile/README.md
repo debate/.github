@@ -1,12 +1,12 @@
 <p align="center">
     <img src="https://i.imgur.com/js2vx7c.png" width="800px" />    <br />   
-    <a href="https://debate-ai.com"><img height="20px" src="https://img.shields.io/badge/App-blueviolet?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
       <a href="https://d.ebate.app/journal"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.20320093.svg" alt="DOI" /></a>
      <a href="https://www.reddit.com/r/Debate+PublicForumDebate+lincolndouglas+policydebate/"><img  height="20px" src="https://img.shields.io/badge/_Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit Forum"></a>
     <a href="https://www.tabroom.com/"><img height="20px" src="https://img.shields.io/badge/🏆_Tournaments-informational?style=for-the-badge" alt="Tournaments"></a>
-    <a href="https://debate-ai.com/docs"><img src="https://img.shields.io/badge/Docs-blue?logo=ReadTheDocs&logoColor=white" alt="Documentation" /></a>
+    <a href="https://debate-ai.com"><img height="20px" src="https://img.shields.io/badge/App-red?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
     <a href="https://debate-ai.com/api"><img src="https://img.shields.io/badge/API-blue?logo=fastapi&logoColor=white" alt="API" /></a>
     <a href="https://youtu.be/XB0tzpBUEKQ"><img height="20px" src="https://img.shields.io/badge/YouTube-red?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+    <a href="https://debate-ai.com/docs"><img src="https://img.shields.io/badge/Docs-blue?logo=ReadTheDocs&logoColor=white" alt="Documentation" /></a>
     <br />
      <a href="https://status.debate-ai.com"><img
     src="https://uptime.betterstack.com/status-badges/v1/monitor/2yp1i.svg"
