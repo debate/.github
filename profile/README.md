@@ -1,3 +1,4 @@
+Stop reinventing the wheel, build open-source better variants. 
 <p align="center">
     <img src="https://i.imgur.com/js2vx7c.png" width="800px" />    <br />   
       <a href="https://d.ebate.app/journal"><img src="https://i.imgur.com/XlRIZzi.png" alt="DOI" /></a>
